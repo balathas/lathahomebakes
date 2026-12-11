@@ -8,6 +8,7 @@
     name="description"
     content="Latha Home Bakes (@latha_home_bakes) — Hygienic, small-batch home bakery in Chennai crafting Christmas plum cakes, custom celebration cakes, rich brownies, tea cakes, and festive hampers."
   />
+  <link rel="icon" type="image/png" href="./LathaHomebakes-logo.png" />
 
   <!-- Open Graph Meta Tags for Clean WhatsApp & Social Link Previews -->
   <meta property="og:type" content="website" />
@@ -37,6 +38,7 @@
       --canvas: #f3ebe1;
       --card-surface: #fefcf9;
       --accent-surface: #f8f1e7;
+      --illus-surface: #fbf3e8;
       --text-espresso: #3c2212;
       --text-cocoa: #6b4f3f;
       --accent-terracotta: #8c381c;
@@ -58,7 +60,7 @@
     }
 
     /* =========================================================================
-       BASE RESET & SMOOTH SCROLLING
+       BASE RESET, SMOOTH SCROLLING & SUBTLE BAKING-DOODLE CANVAS PATTERN
        ========================================================================= */
     *,
     *::before,
@@ -77,6 +79,10 @@
     body {
       font-family: var(--font-sans);
       background-color: var(--canvas);
+      /* Subtle ~6.5% opacity monochrome warm-copper baking doodles (whisk, rolling pin, cookie, heart, sparkle) */
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' stroke='%238c381c' stroke-opacity='0.065' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3C!-- Whisk --%3E%3Cg transform='translate(28 24) rotate(-30)'%3E%3Crect x='7' y='26' width='4' height='14' rx='2'/%3E%3Cpath d='M9 26 C3 17 3 7 9 3 C15 7 15 17 9 26 Z'/%3E%3Cpath d='M9 26 C6 17 6 8 9 3 C12 8 12 17 9 26 Z'/%3E%3C/g%3E%3C!-- Rolling Pin --%3E%3Cg transform='translate(142 36) rotate(24)'%3E%3Crect x='8' y='5' width='26' height='10' rx='3'/%3E%3Cpath d='M8 10 H2 M34 10 H40'/%3E%3Ccircle cx='1.5' cy='10' r='1.5'/%3E%3Ccircle cx='40.5' cy='10' r='1.5'/%3E%3C/g%3E%3C!-- Chocolate Chip Cookie --%3E%3Cg transform='translate(104 114)'%3E%3Ccircle cx='14' cy='14' r='11'/%3E%3Ccircle cx='10' cy='10' r='1.2' fill='%238c381c' fill-opacity='0.065'/%3E%3Ccircle cx='17' cy='11' r='1.2' fill='%238c381c' fill-opacity='0.065'/%3E%3Ccircle cx='13' cy='17' r='1.2' fill='%238c381c' fill-opacity='0.065'/%3E%3Ccircle cx='18' cy='17' r='1' fill='%238c381c' fill-opacity='0.065'/%3E%3C/g%3E%3C!-- Tiny Heart --%3E%3Cpath d='M42 162 c-2.5-3.5-8-3-8 1.5 c0 4.5 8 8.5 8 8.5 s8-4 8-8.5 c0-4.5-5.5-5-8-1.5 z'/%3E%3C!-- 4-Point Sparkles --%3E%3Cpath d='M104 28 Q104 35 111 35 Q104 35 104 42 Q104 35 97 35 Q104 35 104 28 Z'/%3E%3Cpath d='M182 152 Q182 158 188 158 Q182 158 182 164 Q182 158 176 158 Q182 158 182 152 Z'/%3E%3Cpath d='M30 106 Q30 110 34 110 Q30 110 30 114 Q30 110 26 110 Q30 110 30 106 Z'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 220px 220px;
+      background-repeat: repeat;
       color: var(--text-espresso);
       line-height: 1.65;
       overflow-x: hidden;
@@ -151,13 +157,18 @@
       height: 60px;
     }
 
-    /* Transparent 16:9 PNG sized to fit cleanly inside the circular warm medallion */
+    /* Pre-styled class for swapping in your transparent ./LathaHomebakes-logo.png */
     .logo-img {
       height: 88%;
       width: auto;
       max-width: none;
       display: block;
       object-fit: contain;
+    }
+
+    .logo-svg {
+      width: 100%;
+      height: 100%;
     }
 
     .brand-title {
@@ -183,7 +194,7 @@
       letter-spacing: 0.34em;
       text-transform: uppercase;
       margin-top: 0.25rem;
-      padding-left: 0.34em; /* Visually centers tracked text */
+      padding-left: 0.34em;
     }
 
     .header-divider {
@@ -233,7 +244,7 @@
     }
 
     /* =========================================================================
-       SHARED SECTION HEADINGS & "BACK TO TOP" PILL
+       SHARED SECTION HEADINGS, HAND-DRAWN DIVIDERS & "BACK TO TOP" PILL
        ========================================================================= */
     .card-header {
       text-align: center;
@@ -259,7 +270,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 0.6rem;
+      gap: 0.55rem;
       margin: 0.75rem auto 0;
       color: var(--accent-copper);
     }
@@ -267,7 +278,7 @@
     .ornament::before,
     .ornament::after {
       content: "";
-      width: 2.5rem;
+      width: 2.4rem;
       height: 1px;
       background-color: var(--border-ring);
     }
@@ -315,7 +326,6 @@
       text-align: center;
     }
 
-    /* Subtle inner parchment frame */
     .card--festive::before {
       content: "";
       position: absolute;
@@ -366,7 +376,14 @@
       font-weight: 600;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      margin-bottom: 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    /* POC Feature 1: Hand-drawn Plum Cake Accent Illustration */
+    .festive-illus-wrap {
+      width: 178px;
+      margin: 0 auto 0.75rem;
+      filter: drop-shadow(0 4px 10px rgba(90, 53, 34, 0.1));
     }
 
     .festive-heading {
@@ -444,7 +461,7 @@
     }
 
     /* =========================================================================
-       3. CARD 2: OUR STORY & KITCHEN HYGIENE PROMISE
+       3. CARD 2: OUR STORY & COZY HOME OVEN ILLUSTRATION
        ========================================================================= */
     .story-box {
       background-color: var(--accent-surface);
@@ -453,6 +470,10 @@
       border-radius: var(--radius-inner);
       padding: 1.4rem 1.3rem;
       margin-bottom: 1.5rem;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      align-items: center;
     }
 
     .story-text {
@@ -463,6 +484,31 @@
 
     .story-text + .story-text {
       margin-top: 0.85rem;
+    }
+
+    /* POC Feature 2: Framed Cozy Home Oven Illustration */
+    .story-oven-frame {
+      background-color: var(--illus-surface);
+      border: 1px solid var(--border-card);
+      border-radius: 12px;
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      max-width: 230px;
+      width: 100%;
+      margin: 0 auto;
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .story-oven-caption {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-copper);
+      margin-top: 0.35rem;
     }
 
     .promise-grid {
@@ -509,7 +555,7 @@
     }
 
     /* =========================================================================
-       4. CARD 3: OUR MENU (3-CARD GRID)
+       4. CARD 3: HANDCRAFTED MENU (BESPOKE ILLUSTRATED FRAMES)
        ========================================================================= */
     .menu-grid {
       display: grid;
@@ -532,28 +578,25 @@
       border-color: var(--border-ring);
     }
 
-    .menu-photo-placeholder {
-      background-color: #efe3d4;
-      border: 1px dashed var(--border-ring);
+    /* POC Feature 3: Warm Parchment Illustration Frame */
+    .menu-illus-frame {
+      background-color: var(--illus-surface);
+      border: 1px solid var(--border-card);
       border-radius: 10px;
-      min-height: 8.75rem;
+      height: 9.75rem;
       margin-bottom: 1rem;
-      padding: 1rem;
+      padding: 0.75rem;
       display: flex;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 0.45rem;
-      color: var(--accent-terracotta);
-      text-align: center;
+      overflow: hidden;
     }
 
-    .menu-photo-placeholder span {
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      color: var(--text-cocoa);
+    .menu-illus-svg {
+      width: 100%;
+      height: 100%;
+      max-width: 165px;
+      filter: drop-shadow(0 3px 6px rgba(90, 53, 34, 0.08));
     }
 
     .menu-title {
@@ -748,6 +791,14 @@
       }
     }
 
+    @media (min-width: 640px) {
+      .story-box {
+        grid-template-columns: 1.45fr 0.95fr;
+        padding: 1.6rem 1.65rem;
+        gap: 1.5rem;
+      }
+    }
+
     @media (min-width: 740px) {
       .promise-grid {
         grid-template-columns: repeat(3, 1fr);
@@ -769,7 +820,11 @@
     <header class="card header-card" id="top">
       <div class="brand-lockup-wrap">
         <div class="logo-frame">
-          <img src="./LathaHomebakes-logo.png" alt="Latha Home Bakes Logo" class="logo-img" />
+          <img
+            src="./LathaHomebakes-logo.png"
+            alt="Latha Home Bakes Logo"
+            class="logo-img"
+          />
         </div>
 
         <div class="brand-title">
@@ -790,12 +845,10 @@
 
     <!-- =========================================================================
          2. CARD 1: SWAPPABLE CHRISTMAS PLUM CAKE PRE-ORDER CARD
-         Comment out everything between SEASONAL BANNER START and END after Christmas,
-         or swap the text for Pongal, Valentine's, or other seasonal menus.
+         Comment out everything between SEASONAL BANNER START and END after Christmas.
          ========================================================================= -->
     <!-- SEASONAL BANNER START -->
     <section class="card card--festive" id="preorder" aria-label="Christmas Plum Cake Pre-Orders">
-      <!-- Subtle Inline SVG Botanical Corner Accents -->
       <svg class="festive-corner festive-corner--tl" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
         <path d="M 10 68 C 12 36 32 14 68 10" stroke-linecap="round" />
         <path d="M 22 44 C 14 38 14 28 21 29 C 26 30 27 38 22 44 Z" />
@@ -818,6 +871,60 @@
           </svg>
           <span>Limited Festive Batch</span>
         </span>
+
+        <!-- Hand-Drawn Whole, Unsliced Christmas Plum Cake on Wooden Platter -->
+        <div class="festive-illus-wrap" aria-hidden="true">
+          <svg viewBox="0 0 210 118" xmlns="http://www.w3.org/2000/svg">
+            <!-- Soft shadow beneath wooden platter -->
+            <ellipse cx="105" cy="100" rx="84" ry="10" fill="#d9bda2" opacity="0.55" />
+            <!-- Warm Wooden Platter / Board with Handle -->
+            <path d="M26 84 Q26 73 44 73 L152 73 Q165 73 170 80 L190 80 Q198 80 197 86 Q196 92 188 92 L168 92 Q162 98 150 98 L42 98 Q26 98 26 84 Z" fill="#e5b887" stroke="#5a3522" stroke-width="2" stroke-linejoin="round" />
+            <circle cx="187" cy="86" r="2.6" fill="#f5e2cf" stroke="#5a3522" stroke-width="1.4" />
+            <path d="M38 89 H150" stroke="#c8935c" stroke-width="1.3" stroke-linecap="round" opacity="0.65" />
+
+            <!-- Whole, Unsliced Round Domed Christmas Plum Cake -->
+            <path d="M46 54 C46 28 70 18 100 18 C130 18 154 28 154 54 L152 80 C152 89 130 93 100 93 C70 93 48 89 48 80 Z" fill="#73391c" stroke="#5a3522" stroke-width="2.1" stroke-linejoin="round" />
+            <!-- Rich Amber-Brown Glazed Dome Top -->
+            <path d="M46 54 C46 28 70 18 100 18 C130 18 154 28 154 54 C138 62 120 65 100 65 C80 65 62 62 46 54 Z" fill="#9a5228" stroke="#5a3522" stroke-width="1.9" stroke-linejoin="round" />
+            <!-- Subtle Gloss Highlight on Glaze -->
+            <path d="M62 36 Q78 24 102 24" fill="none" stroke="#c97d49" stroke-width="2.4" stroke-linecap="round" opacity="0.7" />
+
+            <!-- Generous Topping: Whole Almonds, Cashews, Walnuts & Candied Fruits -->
+            <!-- Whole Almonds -->
+            <ellipse cx="76" cy="36" rx="7" ry="3.4" transform="rotate(-18 76 36)" fill="#e8ba78" stroke="#5a3522" stroke-width="1.3" />
+            <ellipse cx="122" cy="35" rx="7" ry="3.4" transform="rotate(18 122 35)" fill="#f0c98d" stroke="#5a3522" stroke-width="1.3" />
+            <ellipse cx="101" cy="48" rx="7.2" ry="3.5" transform="rotate(-6 101 48)" fill="#e8ba78" stroke="#5a3522" stroke-width="1.3" />
+            <!-- Cashew Curves -->
+            <path d="M84 26 Q94 21 98 28 Q94 33 88 30 Q84 29 84 26 Z" fill="#f7dfb4" stroke="#5a3522" stroke-width="1.2" />
+            <path d="M116 47 Q126 42 130 49 Q126 54 120 51 Q116 50 116 47 Z" fill="#f7dfb4" stroke="#5a3522" stroke-width="1.2" />
+            <!-- Walnut Halves -->
+            <path d="M64 47 C61 42 68 39 72 43 C76 40 81 44 77 49 C74 52 66 51 64 47 Z" fill="#b87642" stroke="#5a3522" stroke-width="1.2" />
+            <path d="M103 28 C100 23 107 20 111 24 C115 21 120 25 116 30 C113 33 105 32 103 28 Z" fill="#b87642" stroke="#5a3522" stroke-width="1.2" />
+            <!-- Candied Cherries & Dried Fruits -->
+            <circle cx="91" cy="38" r="3.8" fill="#c74337" stroke="#5a3522" stroke-width="1.2" />
+            <circle cx="111" cy="39" r="3.5" fill="#c74337" stroke="#5a3522" stroke-width="1.2" />
+            <circle cx="85" cy="51" r="3.3" fill="#5e7d45" stroke="#5a3522" stroke-width="1.1" />
+            <circle cx="135" cy="43" r="3.3" fill="#d98c2b" stroke="#5a3522" stroke-width="1.1" />
+            <circle cx="62" cy="41" r="3" fill="#5e7d45" stroke="#5a3522" stroke-width="1.1" />
+            <!-- Subtle Studded Fruits Visible on Cake Side -->
+            <circle cx="66" cy="72" r="2.2" fill="#4d2412" />
+            <circle cx="88" cy="78" r="2.4" fill="#c74337" opacity="0.85" />
+            <circle cx="116" cy="75" r="2.2" fill="#e8ba78" opacity="0.85" />
+            <circle cx="136" cy="70" r="2.1" fill="#4d2412" />
+
+            <!-- Tiny Festive Holly Sprig Accent on Right Edge -->
+            <g transform="translate(132 18)">
+              <path d="M4 12 C8 4 17 3 21 8 C16 12 11 14 4 12 Z" fill="#4f7440" stroke="#5a3522" stroke-width="1.3" stroke-linejoin="round" />
+              <path d="M3 13 C10 15 16 20 14 26 C8 24 4 19 3 13 Z" fill="#5f864d" stroke="#5a3522" stroke-width="1.3" stroke-linejoin="round" />
+              <circle cx="3" cy="12" r="2.8" fill="#c74337" stroke="#5a3522" stroke-width="1.1" />
+              <circle cx="7" cy="15" r="2.4" fill="#c74337" stroke="#5a3522" stroke-width="1.1" />
+            </g>
+
+            <!-- Tiny Festive Sparkles -->
+            <path d="M26 36 Q26 42 32 42 Q26 42 26 48 Q26 42 20 42 Q26 42 26 36 Z" fill="#e5a641" stroke="#5a3522" stroke-width="0.9" />
+            <path d="M174 34 Q174 39 179 39 Q174 39 174 44 Q174 39 169 39 Q174 39 174 34 Z" fill="#e5a641" stroke="#5a3522" stroke-width="0.9" />
+          </svg>
+        </div>
 
         <h1 class="festive-heading">Christmas Plum Cake Pre-Orders Are Open</h1>
 
@@ -855,24 +962,82 @@
     <section class="card" id="story" aria-labelledby="story-heading">
       <div class="card-header">
         <h2 class="card-heading" id="story-heading">Baked With Care, From Our Home to Yours</h2>
+        <!-- Hand-drawn Sparkle + Mini Heart Ornament Divider -->
         <div class="ornament" aria-hidden="true">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M12 20c0-6 4-10 8-12-4 0-8 2-8 6 0-4-4-6-8-6 4 2 8 6 8 12z" />
+          <svg width="46" height="18" viewBox="0 0 46 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 4 Q6 9 11 9 Q6 9 6 14 Q6 9 1 9 Q6 9 6 4 Z" />
+            <path d="M23 6.2 C21.5 3.8 17.5 4.2 17.5 7.4 C17.5 10.6 23 13.8 23 13.8 C23 13.8 28.5 10.6 28.5 7.4 C28.5 4.2 24.5 3.8 23 6.2 Z" fill="#f4c5bd" />
+            <path d="M40 4 Q40 9 45 9 Q40 9 40 14 Q40 9 35 9 Q40 9 40 4 Z" />
           </svg>
         </div>
       </div>
 
       <div class="story-box">
-        <p class="story-text">
-          Latha Home Bakes began right in our own kitchen out of a deeply personal need&mdash;avoiding
-          outside food for our family&rsquo;s health and dietary wellbeing. Every cake, brownie, and
-          festive treat was perfected so our loved ones could enjoy fresh, celebration-worthy bakes
-          with complete peace of mind.
-        </p>
-        <p class="story-text">
-          That exact same home-kitchen standard&mdash;unhurried preparation, spotless hygiene, and
-          honest ingredients&mdash;is what goes into every single order we share with you today.
-        </p>
+        <div>
+          <p class="story-text">
+            Latha Home Bakes began right in our own kitchen out of a deeply personal need&mdash;avoiding
+            outside food for our family&rsquo;s health and dietary wellbeing. Every cake, brownie, and
+            festive treat was perfected so our loved ones could enjoy fresh, celebration-worthy bakes
+            with complete peace of mind.
+          </p>
+          <p class="story-text">
+            That exact same home-kitchen standard&mdash;unhurried preparation, spotless hygiene, and
+            honest ingredients&mdash;is what goes into every single order we share with you today.
+          </p>
+        </div>
+
+        <!-- POC FEATURE 2: Cozy Cream Countertop Home Oven Illustration -->
+        <div class="story-oven-frame" aria-hidden="true">
+          <svg width="175" height="128" viewBox="0 0 180 132" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="ovenGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#ffe7a8" />
+                <stop offset="55%" stop-color="#f7be6d" />
+                <stop offset="100%" stop-color="#df8c47" />
+              </linearGradient>
+            </defs>
+            <!-- Soft countertop shadow -->
+            <ellipse cx="90" cy="118" rx="74" ry="7" fill="#dfd0be" opacity="0.65" />
+            <!-- Feet -->
+            <rect x="30" y="108" width="14" height="8" rx="3" fill="#6b4f3f" stroke="#5a3522" stroke-width="1.8" />
+            <rect x="136" y="108" width="14" height="8" rx="3" fill="#6b4f3f" stroke="#5a3522" stroke-width="1.8" />
+            <!-- Cream Oven Body -->
+            <rect x="20" y="24" width="140" height="86" rx="12" fill="#f9eedc" stroke="#5a3522" stroke-width="2.2" />
+            <!-- Subtle top highlight -->
+            <path d="M30 28 H150" stroke="#ffffff" stroke-width="2" stroke-linecap="round" opacity="0.8" />
+            <!-- Oven Door Outer Frame -->
+            <rect x="30" y="36" width="96" height="62" rx="7" fill="#efe0c8" stroke="#5a3522" stroke-width="1.9" />
+            <!-- Oven Handle -->
+            <rect x="38" y="42" width="80" height="5.5" rx="2.75" fill="#d8c3ab" stroke="#5a3522" stroke-width="1.6" />
+            <!-- Warm Glowing Glass Window -->
+            <rect x="37" y="53" width="82" height="39" rx="4.5" fill="url(#ovenGlow)" stroke="#5a3522" stroke-width="1.8" />
+            <!-- Baking Tray & Cookies Inside -->
+            <line x1="42" y1="81" x2="114" y2="81" stroke="#5a3522" stroke-width="2" stroke-linecap="round" />
+            <ellipse cx="56" cy="77" rx="8" ry="4" fill="#c88346" stroke="#5a3522" stroke-width="1.3" />
+            <circle cx="53" cy="76" r="1" fill="#5a3522" />
+            <circle cx="58" cy="77" r="1" fill="#5a3522" />
+            <ellipse cx="78" cy="77" rx="8" ry="4" fill="#c88346" stroke="#5a3522" stroke-width="1.3" />
+            <circle cx="76" cy="76" r="1" fill="#5a3522" />
+            <circle cx="81" cy="77" r="1" fill="#5a3522" />
+            <ellipse cx="100" cy="77" rx="8" ry="4" fill="#c88346" stroke="#5a3522" stroke-width="1.3" />
+            <circle cx="98" cy="76" r="1" fill="#5a3522" />
+            <circle cx="102" cy="77" r="1" fill="#5a3522" />
+            <!-- Glass reflection lines -->
+            <path d="M44 61 L52 57 M45 67 L56 61" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" opacity="0.65" />
+            <!-- 3 Side Control Dials -->
+            <circle cx="143" cy="46" r="7" fill="#e5d3bc" stroke="#5a3522" stroke-width="1.7" />
+            <line x1="143" y1="46" x2="147" y2="42" stroke="#5a3522" stroke-width="1.7" stroke-linecap="round" />
+            <circle cx="143" cy="68" r="7" fill="#e5d3bc" stroke="#5a3522" stroke-width="1.7" />
+            <line x1="143" y1="68" x2="148" y2="68" stroke="#5a3522" stroke-width="1.7" stroke-linecap="round" />
+            <circle cx="143" cy="90" r="7" fill="#e5d3bc" stroke="#5a3522" stroke-width="1.7" />
+            <line x1="143" y1="90" x2="143" y2="85" stroke="#5a3522" stroke-width="1.7" stroke-linecap="round" />
+            <!-- Tiny Warmth Heart & Sparkles Above Oven -->
+            <path d="M90 12 C88.5 9.5 84.5 10 84.5 13 C84.5 16 90 19 90 19 C90 19 95.5 16 95.5 13 C95.5 10 91.5 9.5 90 12 Z" fill="#f3b6ad" stroke="#5a3522" stroke-width="1.3" />
+            <path d="M68 12 Q68 16 72 16 Q68 16 68 20 Q68 16 64 16 Q68 16 68 12 Z" fill="#e5a641" />
+            <path d="M112 12 Q112 16 116 16 Q112 16 112 20 Q112 16 108 16 Q112 16 112 12 Z" fill="#e5a641" />
+          </svg>
+          <span class="story-oven-caption">Fresh From Our Home Oven</span>
+        </div>
       </div>
 
       <div class="promise-grid">
@@ -918,7 +1083,7 @@
     </section>
 
     <!-- =========================================================================
-         4. CARD 3: OUR MENU
+         4. CARD 3: HANDCRAFTED MENU (POC FEATURE 3: ILLUSTRATED CARDS)
          ========================================================================= -->
     <section class="card" id="menu" aria-labelledby="menu-heading">
       <div class="card-header">
@@ -926,20 +1091,58 @@
         <p class="card-intro">
           Freshly baked to order in small batches. Eggless options available on request.
         </p>
+        <!-- Hand-drawn Whisk & Sparkle Ornament Divider -->
+        <div class="ornament" aria-hidden="true">
+          <svg width="50" height="18" viewBox="0 0 50 18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 5 Q6 9 10 9 Q6 9 6 13 Q6 9 2 9 Q6 9 6 5 Z" />
+            <g transform="translate(15 4)">
+              <rect x="0" y="3.5" width="7" height="3" rx="1.5" />
+              <path d="M7 5 C12 1 18 1 21 5 C18 9 12 9 7 5 Z" />
+              <path d="M7 5 C12 3 18 3 21 5 C18 7 12 7 7 5 Z" />
+            </g>
+            <path d="M44 5 Q44 9 48 9 Q44 9 44 13 Q44 9 40 9 Q44 9 44 5 Z" />
+          </svg>
+        </div>
       </div>
 
       <div class="menu-grid">
-        <!-- Menu Item 1 -->
+        <!-- Menu Item 1: Custom Celebration Cakes -->
         <article class="menu-item">
-          <!-- OPTIONAL PHOTO SWAP: Replace .menu-photo-placeholder with:
-               <img src="custom-cakes.jpg" alt="Custom Celebration Cakes by Latha Home Bakes" style="width:100%; height:150px; object-fit:cover; border-radius:10px; margin-bottom:1rem;" /> -->
-          <div class="menu-photo-placeholder" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v3" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2z" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M7 12V9a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3" />
+          <!-- OPTIONAL SWAP: Replace .menu-illus-frame with your cropped PNG or real cake photo:
+               <img src="custom-cakes.jpg" alt="Custom Celebration Cakes by Latha Home Bakes" style="width:100%; height:9.75rem; object-fit:cover; border-radius:10px; margin-bottom:1rem;" /> -->
+          <div class="menu-illus-frame" aria-hidden="true">
+            <svg class="menu-illus-svg" viewBox="0 0 170 130" xmlns="http://www.w3.org/2000/svg">
+              <!-- Pedestal Stand -->
+              <ellipse cx="85" cy="116" rx="32" ry="6" fill="#e6d6c3" stroke="#5a3522" stroke-width="1.8" />
+              <path d="M76 96 L72 115 H98 L94 96 Z" fill="#efe2d2" stroke="#5a3522" stroke-width="1.8" stroke-linejoin="round" />
+              <ellipse cx="85" cy="94" rx="54" ry="11" fill="#f7ede0" stroke="#5a3522" stroke-width="1.9" />
+              <!-- Pink Frosted Cake Body -->
+              <path d="M45 55 V88 C45 96 125 96 125 88 V55 Z" fill="#f7b9c2" stroke="#5a3522" stroke-width="2" stroke-linejoin="round" />
+              <!-- Top Icing & Drips -->
+              <ellipse cx="85" cy="55" rx="40" ry="11" fill="#fbd1d7" stroke="#5a3522" stroke-width="1.9" />
+              <path d="M45 55 Q52 67 58 59 Q64 72 72 62 Q80 73 88 62 Q96 72 104 61 Q112 69 118 59 Q122 63 125 55" fill="#fbd1d7" stroke="#5a3522" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+              <!-- Colorful Sprinkles -->
+              <line x1="56" y1="74" x2="60" y2="77" stroke="#8c381c" stroke-width="2" stroke-linecap="round" />
+              <line x1="70" y1="82" x2="75" y2="80" stroke="#e5a641" stroke-width="2" stroke-linecap="round" />
+              <line x1="86" y1="77" x2="90" y2="81" stroke="#6aa0a6" stroke-width="2" stroke-linecap="round" />
+              <line x1="102" y1="81" x2="107" y2="78" stroke="#e5a641" stroke-width="2" stroke-linecap="round" />
+              <line x1="113" y1="72" x2="117" y2="75" stroke="#8c381c" stroke-width="2" stroke-linecap="round" />
+              <!-- 5 Lit Birthday Candles -->
+              <rect x="57" y="34" width="5" height="19" rx="1.5" fill="#fff4d6" stroke="#5a3522" stroke-width="1.4" />
+              <rect x="70" y="30" width="5" height="22" rx="1.5" fill="#c7e2e4" stroke="#5a3522" stroke-width="1.4" />
+              <rect x="82.5" y="28" width="5" height="24" rx="1.5" fill="#f9d29d" stroke="#5a3522" stroke-width="1.4" />
+              <rect x="95" y="30" width="5" height="22" rx="1.5" fill="#f7b9c2" stroke="#5a3522" stroke-width="1.4" />
+              <rect x="108" y="34" width="5" height="19" rx="1.5" fill="#fff4d6" stroke="#5a3522" stroke-width="1.4" />
+              <!-- Flames -->
+              <path d="M59.5 24 Q63 29 59.5 33 Q56 29 59.5 24 Z" fill="#f6b643" stroke="#5a3522" stroke-width="1.1" />
+              <path d="M72.5 20 Q76 25 72.5 29 Q69 25 72.5 20 Z" fill="#f6b643" stroke="#5a3522" stroke-width="1.1" />
+              <path d="M85 18 Q88.5 23 85 27 Q81.5 23 85 18 Z" fill="#f6b643" stroke="#5a3522" stroke-width="1.1" />
+              <path d="M97.5 20 Q101 25 97.5 29 Q94 25 97.5 20 Z" fill="#f6b643" stroke="#5a3522" stroke-width="1.1" />
+              <path d="M110.5 24 Q114 29 110.5 33 Q107 29 110.5 24 Z" fill="#f6b643" stroke="#5a3522" stroke-width="1.1" />
+              <!-- Tiny Sparkles -->
+              <path d="M28 42 Q28 46 32 46 Q28 46 28 50 Q28 46 24 46 Q28 46 28 42 Z" fill="#e5a641" />
+              <path d="M142 40 Q142 44 146 44 Q142 44 142 48 Q142 44 138 44 Q142 44 142 40 Z" fill="#e5a641" />
             </svg>
-            <span>Made to Order</span>
           </div>
           <h3 class="menu-title">Custom Celebration Cakes</h3>
           <p class="menu-desc">
@@ -947,16 +1150,41 @@
           </p>
         </article>
 
-        <!-- Menu Item 2 -->
+        <!-- Menu Item 2: Rich Brownies & Tea Cakes -->
         <article class="menu-item">
-          <!-- OPTIONAL PHOTO SWAP: Replace .menu-photo-placeholder with:
-               <img src="brownies-tea-cakes.jpg" alt="Rich Brownies and Tea Cakes by Latha Home Bakes" style="width:100%; height:150px; object-fit:cover; border-radius:10px; margin-bottom:1rem;" /> -->
-          <div class="menu-photo-placeholder" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <rect x="4" y="6" width="16" height="12" rx="2" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M12 6v12" />
+          <!-- OPTIONAL SWAP: Replace .menu-illus-frame with your cropped PNG or real photo:
+               <img src="brownies-tea-cakes.jpg" alt="Rich Brownies and Tea Cakes by Latha Home Bakes" style="width:100%; height:9.75rem; object-fit:cover; border-radius:10px; margin-bottom:1rem;" /> -->
+          <div class="menu-illus-frame" aria-hidden="true">
+            <svg class="menu-illus-svg" viewBox="0 0 170 130" xmlns="http://www.w3.org/2000/svg">
+              <!-- Cream Plate -->
+              <ellipse cx="70" cy="96" rx="54" ry="15" fill="#f7ede0" stroke="#5a3522" stroke-width="1.9" />
+              <ellipse cx="70" cy="96" rx="40" ry="9" fill="none" stroke="#d8c3ab" stroke-width="1.3" />
+              <!-- Back-Left Brownie -->
+              <polygon points="34,76 58,68 78,76 54,84" fill="#6b3822" stroke="#5a3522" stroke-width="1.7" stroke-linejoin="round" />
+              <polygon points="34,76 54,84 54,96 34,88" fill="#522816" stroke="#5a3522" stroke-width="1.7" stroke-linejoin="round" />
+              <polygon points="54,84 78,76 78,88 54,96" fill="#421f11" stroke="#5a3522" stroke-width="1.7" stroke-linejoin="round" />
+              <!-- Front-Right Brownie -->
+              <polygon points="62,82 86,74 106,82 82,90" fill="#774028" stroke="#5a3522" stroke-width="1.7" stroke-linejoin="round" />
+              <polygon points="62,82 82,90 82,102 62,94" fill="#582c19" stroke="#5a3522" stroke-width="1.7" stroke-linejoin="round" />
+              <polygon points="82,90 106,82 106,94 82,102" fill="#462213" stroke="#5a3522" stroke-width="1.7" stroke-linejoin="round" />
+              <!-- Top Stacked Brownie with Powdered Sugar Dusting -->
+              <polygon points="48,58 72,50 92,58 68,66" fill="#82472d" stroke="#5a3522" stroke-width="1.8" stroke-linejoin="round" />
+              <polygon points="48,58 68,66 68,78 48,70" fill="#5d301c" stroke="#5a3522" stroke-width="1.8" stroke-linejoin="round" />
+              <polygon points="68,66 92,58 92,70 68,78" fill="#492313" stroke="#5a3522" stroke-width="1.8" stroke-linejoin="round" />
+              <!-- Powdered Sugar Dots -->
+              <circle cx="64" cy="57" r="1.3" fill="#fefcf9" />
+              <circle cx="71" cy="55" r="1.5" fill="#fefcf9" />
+              <circle cx="76" cy="59" r="1.2" fill="#fefcf9" />
+              <circle cx="68" cy="60" r="1.1" fill="#fefcf9" />
+              <!-- Golden Tea Cake Loaf Slice Beside Plate -->
+              <path d="M114 68 Q114 55 130 55 Q148 55 148 68 L146 98 Q146 104 139 104 L121 104 Q114 104 114 98 Z" fill="#f4d58d" stroke="#5a3522" stroke-width="1.9" stroke-linejoin="round" />
+              <path d="M114 68 Q131 59 148 68 Q148 55 130 55 Q114 55 114 68 Z" fill="#c97b36" stroke="#5a3522" stroke-width="1.8" />
+              <circle cx="126" cy="78" r="1.2" fill="#c9954c" />
+              <circle cx="136" cy="85" r="1.4" fill="#c9954c" />
+              <circle cx="128" cy="92" r="1.1" fill="#c9954c" />
+              <!-- Sparkle -->
+              <path d="M36 38 Q36 42 40 42 Q36 42 36 46 Q36 42 32 42 Q36 42 36 38 Z" fill="#e5a641" />
             </svg>
-            <span>Everyday Comfort</span>
           </div>
           <h3 class="menu-title">Rich Brownies &amp; Tea Cakes</h3>
           <p class="menu-desc">
@@ -964,17 +1192,45 @@
           </p>
         </article>
 
-        <!-- Menu Item 3 -->
+        <!-- Menu Item 3: Festive & Seasonal Hampers -->
         <article class="menu-item">
-          <!-- OPTIONAL PHOTO SWAP: Replace .menu-photo-placeholder with:
-               <img src="festive-hampers.jpg" alt="Festive and Seasonal Hampers by Latha Home Bakes" style="width:100%; height:150px; object-fit:cover; border-radius:10px; margin-bottom:1rem;" /> -->
-          <div class="menu-photo-placeholder" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
-              <rect x="3" y="9" width="18" height="4" rx="1" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7M12 9v12" />
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 9c-1.5-3-5-3-5-1s3.5 1 5 1zm0 0c1.5-3 5-3 5-1s-3.5 1-5 1z" />
+          <!-- OPTIONAL SWAP: Replace .menu-illus-frame with your cropped PNG or real photo:
+               <img src="festive-hampers.jpg" alt="Festive and Seasonal Hampers by Latha Home Bakes" style="width:100%; height:9.75rem; object-fit:cover; border-radius:10px; margin-bottom:1rem;" /> -->
+          <div class="menu-illus-frame" aria-hidden="true">
+            <svg class="menu-illus-svg" viewBox="0 0 170 130" xmlns="http://www.w3.org/2000/svg">
+              <!-- Ground shadow -->
+              <ellipse cx="85" cy="108" rx="64" ry="8" fill="#e5d5c3" opacity="0.65" />
+              <!-- Festive Ribboned Bakery Gift Box (Back Right) -->
+              <rect x="84" y="46" width="58" height="56" rx="5" fill="#f7e3cc" stroke="#5a3522" stroke-width="1.9" />
+              <rect x="80" y="40" width="66" height="12" rx="3.5" fill="#f2d3b2" stroke="#5a3522" stroke-width="1.9" />
+              <!-- Terracotta Ribbon & Bow on Gift Box -->
+              <rect x="108" y="40" width="10" height="62" fill="#c7523a" stroke="#5a3522" stroke-width="1.5" />
+              <path d="M113 40 C103 26 92 32 99 40 Z" fill="#c7523a" stroke="#5a3522" stroke-width="1.6" stroke-linejoin="round" />
+              <path d="M113 40 C123 26 134 32 127 40 Z" fill="#c7523a" stroke="#5a3522" stroke-width="1.6" stroke-linejoin="round" />
+              <circle cx="113" cy="40" r="3.2" fill="#e5a641" stroke="#5a3522" stroke-width="1.3" />
+
+              <!-- Whole, Unsliced Rich Plum Cake (Front Left) Wrapped with a Warm Ribbon -->
+              <ellipse cx="62" cy="104" rx="40" ry="7" fill="#e5b887" stroke="#5a3522" stroke-width="1.7" />
+              <path d="M28 74 C28 54 44 48 62 48 C80 48 96 54 96 74 L95 97 C95 103 80 106 62 106 C44 106 29 103 29 97 Z" fill="#73391c" stroke="#5a3522" stroke-width="1.9" stroke-linejoin="round" />
+              <!-- Glazed Uncut Dome Top -->
+              <path d="M28 74 C28 54 44 48 62 48 C80 48 96 54 96 74 C85 80 74 82 62 82 C50 82 39 80 28 74 Z" fill="#9a5228" stroke="#5a3522" stroke-width="1.7" stroke-linejoin="round" />
+              <!-- Whole Nuts & Candied Cherries on Top -->
+              <ellipse cx="48" cy="60" rx="5.2" ry="2.5" transform="rotate(-15 48 60)" fill="#f0c98d" stroke="#5a3522" stroke-width="1.1" />
+              <ellipse cx="75" cy="59" rx="5.2" ry="2.5" transform="rotate(15 75 59)" fill="#e8ba78" stroke="#5a3522" stroke-width="1.1" />
+              <circle cx="62" cy="57" r="3" fill="#c74337" stroke="#5a3522" stroke-width="1.1" />
+              <circle cx="55" cy="68" r="2.7" fill="#5e7d45" stroke="#5a3522" stroke-width="1" />
+              <circle cx="69" cy="68" r="2.8" fill="#d98c2b" stroke="#5a3522" stroke-width="1" />
+              <!-- Warm Festive Ribbon Band Around Whole Plum Cake -->
+              <path d="M29 85 Q62 93 95 85 L95 92 Q62 100 29 92 Z" fill="#c7523a" stroke="#5a3522" stroke-width="1.4" />
+              <!-- Small Ribbon Bow on Front of Cake -->
+              <path d="M62 92 C55 86 49 91 54 96 Z" fill="#c7523a" stroke="#5a3522" stroke-width="1.3" stroke-linejoin="round" />
+              <path d="M62 92 C69 86 75 91 70 96 Z" fill="#c7523a" stroke="#5a3522" stroke-width="1.3" stroke-linejoin="round" />
+              <circle cx="62" cy="92" r="2.4" fill="#e5a641" stroke="#5a3522" stroke-width="1.1" />
+
+              <!-- Sparkles -->
+              <path d="M40 36 Q40 41 45 41 Q40 41 40 46 Q40 41 35 41 Q40 41 40 36 Z" fill="#e5a641" />
+              <path d="M148 28 Q148 32 152 32 Q148 32 148 36 Q148 32 144 32 Q148 32 148 28 Z" fill="#e5a641" />
             </svg>
-            <span>Festive Gifting</span>
           </div>
           <h3 class="menu-title">Festive &amp; Seasonal Hampers</h3>
           <p class="menu-desc">
@@ -1091,7 +1347,11 @@
          ========================================================================= -->
     <footer class="card footer-card">
       <div class="logo-frame logo-frame--footer">
-        <img src="./LathaHomebakes-logo.png" alt="Latha Home Bakes Logo" class="logo-img" />
+        <img
+          src="./LathaHomebakes-logo.png"
+          alt="Latha Home Bakes Logo"
+          class="logo-img"
+        />
       </div>
 
       <p class="footer-name">Latha Home Bakes</p>
