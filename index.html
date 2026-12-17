@@ -15,7 +15,7 @@
   <meta property="og:title" content="Latha Home Bakes | Handcrafted in Chennai" />
   <meta
     property="og:description"
-    content="Baked with care, from our home to yours. Christmas Plum Cake pre-orders open, plus custom celebration cakes, brownies, tea cakes, and festive hampers."
+    content="Baked with care, from our home to yours. Christmas Plum Cake baking in progress, plus custom celebration cakes, brownies, tea cakes, and festive hampers."
   />
   <!-- OPTIONAL: Uncomment and point to your hosted logo or cake photo for WhatsApp preview thumbnails
   <meta property="og:image" content="https://yourdomain.com/LathaHomebakes-logo.png" />
@@ -450,6 +450,13 @@
       outline: none;
     }
 
+    .festive-helper {
+      font-size: 0.84rem;
+      color: var(--text-cocoa);
+      margin: 0.85rem auto 0;
+      max-width: 31rem;
+    }
+
     .card--festive .card-footer-action {
       position: relative;
       z-index: 1;
@@ -715,6 +722,12 @@
       color: var(--text-cocoa);
     }
 
+    .contact-tile--group {
+      margin-top: 1rem;
+      background: linear-gradient(145deg, #fdf5ec 0%, #f7e9d9 100%);
+      border-color: var(--border-ring);
+    }
+
     /* =========================================================================
        6. FOOTER CARD (COMPACT & CENTERED)
        ========================================================================= */
@@ -836,7 +849,7 @@
       <div class="header-divider" aria-hidden="true"></div>
 
       <nav class="header-nav" aria-label="Primary Navigation">
-        <a href="#preorder" class="nav-pill nav-pill--accent">Pre-Order</a>
+        <a href="#updates" class="nav-pill nav-pill--accent">Baking Update</a>
         <a href="#story" class="nav-pill">Our Story</a>
         <a href="#menu" class="nav-pill">Menu</a>
         <a href="#contact" class="nav-pill">Reach Us</a>
@@ -844,11 +857,11 @@
     </header>
 
     <!-- =========================================================================
-         2. CARD 1: SWAPPABLE CHRISTMAS PLUM CAKE PRE-ORDER CARD
+         2. CARD 1: SWAPPABLE CHRISTMAS BATCH UPDATE CARD
          Comment out everything between SEASONAL BANNER START and END after Christmas.
          ========================================================================= -->
     <!-- SEASONAL BANNER START -->
-    <section class="card card--festive" id="preorder" aria-label="Christmas Plum Cake Pre-Orders">
+    <section class="card card--festive" id="updates" aria-label="Christmas Plum Cake Baking Update">
       <svg class="festive-corner festive-corner--tl" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
         <path d="M 10 68 C 12 36 32 14 68 10" stroke-linecap="round" />
         <path d="M 22 44 C 14 38 14 28 21 29 C 26 30 27 38 22 44 Z" />
@@ -869,7 +882,7 @@
           <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 2l2.3 6.7L21 11l-6.7 2.3L12 20l-2.3-6.7L3 11l6.7-2.3L12 2z" />
           </svg>
-          <span>Limited Festive Batch</span>
+          <span>Christmas Batch Update</span>
         </span>
 
         <!-- Hand-Drawn Whole, Unsliced Christmas Plum Cake on Wooden Platter -->
@@ -926,19 +939,20 @@
           </svg>
         </div>
 
-        <h1 class="festive-heading">Christmas Plum Cake Pre-Orders Are Open</h1>
+        <h1 class="festive-heading">Pre-Orders Closed &mdash; Baking in Progress!</h1>
 
         <p class="festive-subcopy">
-          Rich, slow-soaked artisanal plum cakes handcrafted in small batches. Eggless options available.
+          Thank you for the wonderful response! Our Christmas plum cake pre-orders are now closed, and
+          our kitchen ovens are busy baking this season&rsquo;s slow-soaked batches with care.
         </p>
 
         <div class="festive-dates">
-          <span class="date-chip"><strong>Pre-order Cut-off:</strong> Dec 15, 2026</span>
-          <span class="date-chip"><strong>Chennai Pickup &amp; Delivery:</strong> Dec 20&ndash;24, 2026</span>
+          <span class="date-chip"><strong>Status:</strong> Baking in Progress</span>
+          <span class="date-chip"><strong>Scheduled Pickup &amp; Delivery:</strong> Dec 20&ndash;24, 2026</span>
         </div>
 
         <a
-          href="https://wa.me/919884075542?text=Hi%20Latha%20Home%20Bakes!%20I%20would%20like%20to%20pre-order%20Christmas%20Plum%20Cakes."
+          href="https://chat.whatsapp.com/G9X9VKekEmd6v5wP8j3KTK"
           target="_blank"
           rel="noopener noreferrer"
           class="btn-cta"
@@ -946,8 +960,12 @@
           <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12.031 2C6.504 2 2.008 6.496 2.008 12.023c0 1.766.461 3.49 1.337 5.012L2 22l5.106-1.339a9.978 9.978 0 0 0 4.925 1.298h.004c5.526 0 10.022-4.496 10.022-10.023C22.057 6.496 17.557 2 12.031 2zm5.828 14.236c-.246.692-1.434 1.324-1.99 1.406-.512.075-1.174.107-1.894-.122-.436-.139-.996-.324-1.714-.634-3.014-1.302-4.982-4.342-5.132-4.542-.15-.2-1.224-1.629-1.224-3.108s.774-2.205 1.049-2.505c.275-.3.6-.375.8-.375.2 0 .4.002.575.01.184.009.431-.07.674.515.25.6.85 2.074.925 2.224.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.524-.15.15-.306.312-.131.612.175.3.778 1.284 1.67 2.08 1.148 1.024 2.116 1.341 2.416 1.491.3.15.475.125.65-.075.175-.2.75-.875.95-1.175.2-.3.4-.25.675-.15.275.1 1.749.825 2.049.975.3.15.5.225.575.35.075.125.075.725-.171 1.417z" />
           </svg>
-          <span>Pre-Order on WhatsApp</span>
+          <span>Join Our WhatsApp Group</span>
         </a>
+
+        <p class="festive-helper">
+          Join our WhatsApp group for early updates on upcoming festive menus, weekend bakes, and fresh batches.
+        </p>
       </div>
 
       <div class="card-footer-action">
@@ -1336,6 +1354,25 @@
           </div>
         </div>
       </div>
+
+      <!-- Full-Width WhatsApp Community Group Accent Tile -->
+      <a
+        href="https://chat.whatsapp.com/G9X9VKekEmd6v5wP8j3KTK"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="contact-tile contact-tile--group"
+      >
+        <div class="contact-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 2C6.504 2 2.008 6.496 2.008 12.023c0 1.766.461 3.49 1.337 5.012L2 22l5.106-1.339a9.978 9.978 0 0 0 4.925 1.298h.004c5.526 0 10.022-4.496 10.022-10.023C22.057 6.496 17.557 2 12.031 2zm5.828 14.236c-.246.692-1.434 1.324-1.99 1.406-.512.075-1.174.107-1.894-.122-.436-.139-.996-.324-1.714-.634-3.014-1.302-4.982-4.342-5.132-4.542-.15-.2-1.224-1.629-1.224-3.108s.774-2.205 1.049-2.505c.275-.3.6-.375.8-.375.2 0 .4.002.575.01.184.009.431-.07.674.515.25.6.85 2.074.925 2.224.075.15.125.325.025.525-.1.2-.15.325-.3.5-.15.175-.315.39-.45.524-.15.15-.306.312-.131.612.175.3.778 1.284 1.67 2.08 1.148 1.024 2.116 1.341 2.416 1.491.3.15.475.125.65-.075.175-.2.75-.875.95-1.175.2-.3.4-.25.675-.15.275.1 1.749.825 2.049.975.3.15.5.225.575.35.075.125.075.725-.171 1.417z" />
+          </svg>
+        </div>
+        <div class="contact-body">
+          <span class="contact-label">WhatsApp Community</span>
+          <span class="contact-value">WhatsApp Community Group</span>
+          <p class="contact-sub">Join for upcoming bake drops, seasonal menus &amp; updates &rarr;</p>
+        </div>
+      </a>
 
       <div class="card-footer-action">
         <a href="#top" class="back-to-top" aria-label="Back to top">&uarr; Back to Top</a>
